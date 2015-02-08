@@ -156,7 +156,7 @@ PhpDeal uses native PHP expression syntax to work with assertions in conditions.
     public function deposit($amount);
 ```
 
-To access a current object, just use `$this` magic variable, available for dynamic methods. For post-conditions and cloneable objects, there is a special variable, called '$__old` which equals to the state of `$this` before execution of method. This can be useful for state checks.
+To access a current object, just use `$this` magic variable, available for dynamic methods. For post-conditions and cloneable objects, there is a special variable, called `$__old` which equals to the state of `$this` before execution of method. This can be useful for state checks.
 
 There is one more special variable, available for post-conditions, called a `$__result` which holds a return value from method:
 
